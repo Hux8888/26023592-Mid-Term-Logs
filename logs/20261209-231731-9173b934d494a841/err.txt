@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-68hzs_82\main.py", line 4, in <module>
+    for i in range(0,numofinputs()):
+                     ~~~~~~~~~~~^^
+TypeError: 'int' object is not callable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-1d4lq1wz\main.py", line 4, in <module>
+    for i in range(0,numofinputs()):
+                     ~~~~~~~~~~~^^
+TypeError: 'int' object is not callable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-6lsvwvwb\main.py", line 4, in <module>
+    for i in range(0,numofinputs()):
+                     ~~~~~~~~~~~^^
+TypeError: 'int' object is not callable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-7775l4a_\main.py", line 4, in <module>
+    for i in range(0,numofinputs()):
+                     ~~~~~~~~~~~^^
+TypeError: 'int' object is not callable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-9vwcmtf4\main.py", line 4, in <module>
+    for i in range(0,numofinputs()):
+                     ~~~~~~~~~~~^^
+TypeError: 'int' object is not callable

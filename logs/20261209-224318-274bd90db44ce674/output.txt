@@ -1,0 +1,24 @@
+=== #1 ===
+{'name': 'Nguyen Van A', 'age': 9}
+=== #2 ===
+{'name': 'Donald Trump', 'age': 74}
+=== #3 ===
+{'name': 'Nguyen Dinh Bac', 'age': 22}
+=== #4 ===
+Calculated age is negative (-2)!
+=== #5 ===
+{'name': 'Nguyen Van A', 'age': 9}
+=== #6 ===
+{'name': 'Donald Trump', 'age': 74}
+=== #7 ===
+{'name': 'Nguyen Dinh Bac', 'age': 22}
+=== #8 ===
+Calculated age is negative (-2)!
+=== #9 ===
+{'name': 'Nguyen Van A', 'age': 9}
+=== #10 ===
+{'name': 'Donald Trump', 'age': 74}
+=== #11 ===
+{'name': 'Nguyen Dinh Bac', 'age': 22}
+=== #12 ===
+Calculated age is negative (-2)!

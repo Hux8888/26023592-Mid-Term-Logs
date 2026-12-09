@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-p7rmst29\main.py", line 17, in <module>
+    if datanum[i] > k:
+       ^^^^^^^^^^^^^^
+TypeError: '>' not supported between instances of 'str' and 'int'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-5txgkyg4\main.py", line 17, in <module>
+    if datanum[i] > k:
+       ^^^^^^^^^^^^^^
+TypeError: '>' not supported between instances of 'str' and 'int'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-q0g10z1o\main.py", line 17, in <module>
+    if datanum[i] > k:
+       ^^^^^^^^^^^^^^
+TypeError: '>' not supported between instances of 'str' and 'int'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-aiekuviy\main.py", line 17, in <module>
+    if datanum[i] > k:
+       ^^^^^^^^^^^^^^
+TypeError: '>' not supported between instances of 'str' and 'int'

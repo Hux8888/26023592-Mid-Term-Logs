@@ -1,0 +1,12 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-9sxpf9v_\main.py", line 4, in <module>
+    print(chr(ord(word,lower())-1))
+                       ^^^^^
+NameError: name 'lower' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-npuwvqnw\main.py", line 4, in <module>
+    print(chr(ord(word,lower())-1))
+                       ^^^^^
+NameError: name 'lower' is not defined

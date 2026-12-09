@@ -1,0 +1,20 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-t_tczsrg\main.py", line 6, in <module>
+    k = int(input())
+ValueError: invalid literal for int() with base 10: 'apple 3'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-qbxcqgd7\main.py", line 6, in <module>
+    k = int(input())
+ValueError: invalid literal for int() with base 10: 'a 1'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-34akao9z\main.py", line 6, in <module>
+    k = int(input())
+ValueError: invalid literal for int() with base 10: 'a 1'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-qmwsqgkz\main.py", line 6, in <module>
+    k = int(input())
+ValueError: invalid literal for int() with base 10: 'x -5'
