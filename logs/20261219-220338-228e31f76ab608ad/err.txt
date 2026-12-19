@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-3wa4xnkc\main.py", line 16, in <module>
+    if checkdigits(original[i])==True:
+       ~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: checkdigits() missing 1 required positional argument: 'k'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-x328ssgn\main.py", line 16, in <module>
+    if checkdigits(original[i])==True:
+       ~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: checkdigits() missing 1 required positional argument: 'k'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-f4fxdnaf\main.py", line 16, in <module>
+    if checkdigits(original[i])==True:
+       ~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: checkdigits() missing 1 required positional argument: 'k'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-l70l4de_\main.py", line 16, in <module>
+    if checkdigits(original[i])==True:
+       ~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: checkdigits() missing 1 required positional argument: 'k'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-wnd_i_bl\main.py", line 16, in <module>
+    if checkdigits(original[i])==True:
+       ~~~~~~~~~~~^^^^^^^^^^^^^
+TypeError: checkdigits() missing 1 required positional argument: 'k'

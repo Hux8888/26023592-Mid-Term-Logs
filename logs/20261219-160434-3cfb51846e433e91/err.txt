@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-8lnksq0y\main.py", line 20
+    TB=tong/len(nums):
+                     ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-zzdz6vw2\main.py", line 20
+    TB=tong/len(nums):
+                     ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-54176lxo\main.py", line 20
+    TB=tong/len(nums):
+                     ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-up22bpgx\main.py", line 20
+    TB=tong/len(nums):
+                     ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-x4q6g7l2\main.py", line 20
+    TB=tong/len(nums):
+                     ^
+SyntaxError: invalid syntax

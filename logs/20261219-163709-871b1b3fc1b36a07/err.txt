@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-ctyp5afo\main.py", line 25, in <module>
+    if numlist[i] - current[i-1] == 1:
+       ^^^^^^^
+NameError: name 'numlist' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-szx6ic71\main.py", line 25, in <module>
+    if numlist[i] - current[i-1] == 1:
+       ^^^^^^^
+NameError: name 'numlist' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-luo3kg6j\main.py", line 25, in <module>
+    if numlist[i] - current[i-1] == 1:
+       ^^^^^^^
+NameError: name 'numlist' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-w7b_4_rm\main.py", line 25, in <module>
+    if numlist[i] - current[i-1] == 1:
+       ^^^^^^^
+NameError: name 'numlist' is not defined

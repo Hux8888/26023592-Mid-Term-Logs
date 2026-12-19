@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-9fv8xkfo\main.py", line 6, in <module>
+    for j in range(0,int(nums[i])):
+                     ~~~^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '[5,'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-v45l1de8\main.py", line 6, in <module>
+    for j in range(0,int(nums[i])):
+                     ~~~^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '[3,'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-cub6jlpf\main.py", line 6, in <module>
+    for j in range(0,int(nums[i])):
+                     ~~~^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '[1,'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-knlf6cgv\main.py", line 6, in <module>
+    for j in range(0,int(nums[i])):
+                     ~~~^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '[5,'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-_rorl9xi\main.py", line 6, in <module>
+    for j in range(0,int(nums[i])):
+                     ~~~^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '[1,'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-gyrfp7uw\main.py", line 6, in <module>
+    for j in range(0,int(nums[i])):
+                     ~~~^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '[5,'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-4yta8968\main.py", line 6, in <module>
+    for j in range(0,int(nums[i])):
+                     ~~~^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '[3,'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-9bllxqfc\main.py", line 6, in <module>
+    for j in range(0,int(nums[i])):
+                     ~~~^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '[1,'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-tycqdst6\main.py", line 6, in <module>
+    for j in range(0,int(nums[i])):
+                     ~~~^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '[5,'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-degs7ib3\main.py", line 6, in <module>
+    for j in range(0,int(nums[i])):
+                     ~~~^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '[1,'

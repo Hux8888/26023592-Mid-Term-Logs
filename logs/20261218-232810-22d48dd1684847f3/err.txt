@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-1t2kmfi5\main.py", line 6
+    if numlist[j] <= numlist[i] and len(seq[j]) + 1 > len(seq[i)):
+                                                               ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '['
+=== #2 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-ghoqv0qz\main.py", line 6
+    if numlist[j] <= numlist[i] and len(seq[j]) + 1 > len(seq[i)):
+                                                               ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '['
+=== #3 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-7g1y4ujd\main.py", line 6
+    if numlist[j] <= numlist[i] and len(seq[j]) + 1 > len(seq[i)):
+                                                               ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '['
+=== #4 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-1e0s6izb\main.py", line 6
+    if numlist[j] <= numlist[i] and len(seq[j]) + 1 > len(seq[i)):
+                                                               ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '['
+=== #5 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-rjth1w5k\main.py", line 6
+    if numlist[j] <= numlist[i] and len(seq[j]) + 1 > len(seq[i)):
+                                                               ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '['

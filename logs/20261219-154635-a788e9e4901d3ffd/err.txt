@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-e4814nni\main.py", line 11
+    elif hasnum=:
+               ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-vw44itci\main.py", line 11
+    elif hasnum=:
+               ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-fl9g1as9\main.py", line 11
+    elif hasnum=:
+               ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-b7degyh9\main.py", line 11
+    elif hasnum=:
+               ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-bf3ullzi\main.py", line 11
+    elif hasnum=:
+               ^
+SyntaxError: invalid syntax

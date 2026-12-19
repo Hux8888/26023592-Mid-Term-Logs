@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-sct784vv\main.py", line 7, in <module>
+    if numlist[j+1] >= numlist[j] and numlist[j+2] >=numlist[j+1]:
+                                      ~~~~~~~^^^^^
+IndexError: list index out of range
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-22vrswig\main.py", line 7, in <module>
+    if numlist[j+1] >= numlist[j] and numlist[j+2] >=numlist[j+1]:
+                                      ~~~~~~~^^^^^
+IndexError: list index out of range
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-9tpxt0su\main.py", line 7, in <module>
+    if numlist[j+1] >= numlist[j] and numlist[j+2] >=numlist[j+1]:
+                                      ~~~~~~~^^^^^
+IndexError: list index out of range
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-m7tnjhzx\main.py", line 7, in <module>
+    if numlist[j+1] >= numlist[j] and numlist[j+2] >=numlist[j+1]:
+                                      ~~~~~~~^^^^^
+IndexError: list index out of range

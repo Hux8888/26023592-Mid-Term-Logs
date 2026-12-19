@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-zieeju2n\main.py", line 3
+    if data not == []:
+                ^^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-6tdimtsj\main.py", line 3
+    if data not == []:
+                ^^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-xnofd2zu\main.py", line 3
+    if data not == []:
+                ^^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-w73uhnkx\main.py", line 3
+    if data not == []:
+                ^^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-i357xv98\main.py", line 3
+    if data not == []:
+                ^^
+SyntaxError: invalid syntax

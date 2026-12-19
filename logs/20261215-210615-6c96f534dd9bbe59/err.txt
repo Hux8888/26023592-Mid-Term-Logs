@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-vvib4hrh\main.py", line 29, in <module>
+    print(checkstuds(data))
+          ~~~~~~~~~~^^^^^^
+  File "C:\Users\admin\AppData\Local\Temp\py-run-vvib4hrh\main.py", line 24, in checkstuds
+    tuple(totallist)
+    ~~~~~^^^^^^^^^^^
+TypeError: 'tuple' object is not callable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-wxd50v_5\main.py", line 29, in <module>
+    print(checkstuds(data))
+          ~~~~~~~~~~^^^^^^
+  File "C:\Users\admin\AppData\Local\Temp\py-run-wxd50v_5\main.py", line 24, in checkstuds
+    tuple(totallist)
+    ~~~~~^^^^^^^^^^^
+TypeError: 'tuple' object is not callable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-yhhodc7_\main.py", line 29, in <module>
+    print(checkstuds(data))
+          ~~~~~~~~~~^^^^^^
+  File "C:\Users\admin\AppData\Local\Temp\py-run-yhhodc7_\main.py", line 24, in checkstuds
+    tuple(totallist)
+    ^^^^^
+UnboundLocalError: cannot access local variable 'tuple' where it is not associated with a value
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-xlsm5j6o\main.py", line 29, in <module>
+    print(checkstuds(data))
+          ~~~~~~~~~~^^^^^^
+  File "C:\Users\admin\AppData\Local\Temp\py-run-xlsm5j6o\main.py", line 24, in checkstuds
+    tuple(totallist)
+    ~~~~~^^^^^^^^^^^
+TypeError: 'tuple' object is not callable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-fwbc8g7w\main.py", line 29, in <module>
+    print(checkstuds(data))
+          ~~~~~~~~~~^^^^^^
+  File "C:\Users\admin\AppData\Local\Temp\py-run-fwbc8g7w\main.py", line 24, in checkstuds
+    tuple(totallist)
+    ~~~~~^^^^^^^^^^^
+TypeError: 'tuple' object is not callable

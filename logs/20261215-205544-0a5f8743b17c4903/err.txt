@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-44m6x1wx\main.py", line 7
+    TB=TB/len(data)
+                   ^
+IndentationError: unindent does not match any outer indentation level
+=== #2 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-u4divti2\main.py", line 7
+    TB=TB/len(data)
+                   ^
+IndentationError: unindent does not match any outer indentation level
+=== #3 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-eb120ipp\main.py", line 7
+    TB=TB/len(data)
+                   ^
+IndentationError: unindent does not match any outer indentation level
+=== #4 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-jqds2_a2\main.py", line 7
+    TB=TB/len(data)
+                   ^
+IndentationError: unindent does not match any outer indentation level
+=== #5 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-u5ia9mv2\main.py", line 7
+    TB=TB/len(data)
+                   ^
+IndentationError: unindent does not match any outer indentation level

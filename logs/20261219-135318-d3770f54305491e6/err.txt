@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-mjkqikey\main.py", line 7
+    if numlist[j <= numlist[i] and len(seq[j]) + 1 > len(seq[i]):
+              ^
+SyntaxError: '[' was never closed
+=== #2 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-qwuhwvkq\main.py", line 7
+    if numlist[j <= numlist[i] and len(seq[j]) + 1 > len(seq[i]):
+              ^
+SyntaxError: '[' was never closed
+=== #3 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-fj27ki9_\main.py", line 7
+    if numlist[j <= numlist[i] and len(seq[j]) + 1 > len(seq[i]):
+              ^
+SyntaxError: '[' was never closed
+=== #4 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-260vaufa\main.py", line 7
+    if numlist[j <= numlist[i] and len(seq[j]) + 1 > len(seq[i]):
+              ^
+SyntaxError: '[' was never closed
+=== #5 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-b2x_kvde\main.py", line 7
+    if numlist[j <= numlist[i] and len(seq[j]) + 1 > len(seq[i]):
+              ^
+SyntaxError: '[' was never closed

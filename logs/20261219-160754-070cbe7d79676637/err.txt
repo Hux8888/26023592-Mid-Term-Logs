@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-91yr2rga\main.py", line 22, in <module>
+    if TB.is_interger():
+       ^^^^^^^^^^^^^^
+AttributeError: 'float' object has no attribute 'is_interger'. Did you mean '.is_integer' instead of '.is_interger'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-5mh3smbz\main.py", line 22, in <module>
+    if TB.is_interger():
+       ^^^^^^^^^^^^^^
+AttributeError: 'float' object has no attribute 'is_interger'. Did you mean '.is_integer' instead of '.is_interger'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-i8l29xtx\main.py", line 22, in <module>
+    if TB.is_interger():
+       ^^^^^^^^^^^^^^
+AttributeError: 'float' object has no attribute 'is_interger'. Did you mean '.is_integer' instead of '.is_interger'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-pr30ypzl\main.py", line 22, in <module>
+    if TB.is_interger():
+       ^^^^^^^^^^^^^^
+AttributeError: 'float' object has no attribute 'is_interger'. Did you mean '.is_integer' instead of '.is_interger'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-kcie2t86\main.py", line 22, in <module>
+    if TB.is_interger():
+       ^^^^^^^^^^^^^^
+AttributeError: 'float' object has no attribute 'is_interger'. Did you mean '.is_integer' instead of '.is_interger'?

@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-7lkek_dq\main.py", line 6
+    for j in range(i+1,len(numlist)-:
+                                    ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-_86las5l\main.py", line 6
+    for j in range(i+1,len(numlist)-:
+                                    ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-8rjynva_\main.py", line 6
+    for j in range(i+1,len(numlist)-:
+                                    ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-fhvx_x5g\main.py", line 6
+    for j in range(i+1,len(numlist)-:
+                                    ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-qt0e0oy0\main.py", line 6
+    for j in range(i+1,len(numlist)-:
+                                    ^
+SyntaxError: invalid syntax

@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-jcz_gqoj\main.py", line 10
+    elif sentence[i-1]="0":
+         ^^^^^^^^^^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #2 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-5vukbqv1\main.py", line 10
+    elif sentence[i-1]="0":
+         ^^^^^^^^^^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #3 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-4vf018c0\main.py", line 10
+    elif sentence[i-1]="0":
+         ^^^^^^^^^^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #4 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-i7wi8r6d\main.py", line 10
+    elif sentence[i-1]="0":
+         ^^^^^^^^^^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?
+=== #5 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-dakejjbe\main.py", line 10
+    elif sentence[i-1]="0":
+         ^^^^^^^^^^^^^
+SyntaxError: cannot assign to subscript here. Maybe you meant '==' instead of '='?

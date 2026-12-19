@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-ox3gv7rz\main.py", line 24, in <module>
+    if data1[posdata1] < data2[posdata2]:
+                         ~~~~~^^^^^^^^^^
+IndexError: list index out of range
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-r65bibpg\main.py", line 43, in <module>
+    newlist.append(data1[posdata2])
+                   ~~~~~^^^^^^^^^^
+IndexError: list index out of range
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-tk4z4h35\main.py", line 43, in <module>
+    newlist.append(data1[posdata2])
+                   ~~~~~^^^^^^^^^^
+IndexError: list index out of range
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-hju2g32n\main.py", line 43, in <module>
+    newlist.append(data1[posdata2])
+                   ~~~~~^^^^^^^^^^
+IndexError: list index out of range

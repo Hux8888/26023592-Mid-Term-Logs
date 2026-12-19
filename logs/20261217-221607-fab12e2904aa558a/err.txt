@@ -1,0 +1,27 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-z0kgl7rk\main.py", line 14, in <module>
+    print(checkorder(data1))
+          ~~~~~~~~~~^^^^^^^
+  File "C:\Users\admin\AppData\Local\Temp\py-run-z0kgl7rk\main.py", line 9, in checkorder
+    if not list[i] < list[i+1]:
+                     ~~~~^^^^^
+IndexError: list index out of range
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-y4w6zg_6\main.py", line 14, in <module>
+    print(checkorder(data1))
+          ~~~~~~~~~~^^^^^^^
+  File "C:\Users\admin\AppData\Local\Temp\py-run-y4w6zg_6\main.py", line 9, in checkorder
+    if not list[i] < list[i+1]:
+                     ~~~~^^^^^
+IndexError: list index out of range
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-srnlct4r\main.py", line 14, in <module>
+    print(checkorder(data1))
+          ~~~~~~~~~~^^^^^^^
+  File "C:\Users\admin\AppData\Local\Temp\py-run-srnlct4r\main.py", line 9, in checkorder
+    if not list[i] < list[i+1]:
+                     ~~~~^^^^^
+IndexError: list index out of range

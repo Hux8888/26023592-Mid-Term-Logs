@@ -1,0 +1,18 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-1mh5k99d\main.py", line 9, in <module>
+    if nums[i] > nums[j]:
+                 ~~~~^^^
+IndexError: list index out of range
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-5nqcak6_\main.py", line 9, in <module>
+    if nums[i] > nums[j]:
+                 ~~~~^^^
+IndexError: list index out of range
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-gedpftlw\main.py", line 9, in <module>
+    if nums[i] > nums[j]:
+                 ~~~~^^^
+IndexError: list index out of range

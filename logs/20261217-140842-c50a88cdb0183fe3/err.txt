@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-hqkz_fhu\main.py", line 7, in <module>
+    mang=sum(nums[i,i+1])%m
+             ~~~~^^^^^^^
+TypeError: string indices must be integers, not 'tuple'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-mk30v5zu\main.py", line 7, in <module>
+    mang=sum(nums[i,i+1])%m
+             ~~~~^^^^^^^
+TypeError: string indices must be integers, not 'tuple'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-myybzx4p\main.py", line 7, in <module>
+    mang=sum(nums[i,i+1])%m
+             ~~~~^^^^^^^
+TypeError: string indices must be integers, not 'tuple'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-7voene6v\main.py", line 7, in <module>
+    mang=sum(nums[i,i+1])%m
+             ~~~~^^^^^^^
+TypeError: string indices must be integers, not 'tuple'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-bisislh5\main.py", line 7, in <module>
+    mang=sum(nums[i,i+1])%m
+             ~~~~^^^^^^^
+TypeError: string indices must be integers, not 'tuple'

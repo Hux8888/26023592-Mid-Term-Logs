@@ -1,0 +1,24 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-u3_z2fsl\main.py", line 7, in <module>
+    if not i == len(sentence) and sentence[i].isdigit() and sentence[i+1].isdigit():
+                                                            ~~~~~~~~^^^^^
+IndexError: string index out of range
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-4c3trwkk\main.py", line 7, in <module>
+    if not i == len(sentence) and sentence[i].isdigit() and sentence[i+1].isdigit():
+                                                            ~~~~~~~~^^^^^
+IndexError: string index out of range
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-ewnktzx0\main.py", line 7, in <module>
+    if not i == len(sentence) and sentence[i].isdigit() and sentence[i+1].isdigit():
+                                                            ~~~~~~~~^^^^^
+IndexError: string index out of range
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-75n1g_iv\main.py", line 7, in <module>
+    if not i == len(sentence) and sentence[i].isdigit() and sentence[i+1].isdigit():
+                                                            ~~~~~~~~^^^^^
+IndexError: string index out of range

@@ -1,0 +1,25 @@
+=== #1 ===
+True
+True
+False
+False
+=== #2 ===
+False
+False
+True
+True
+=== #3 ===
+True
+True
+False
+False
+=== #4 ===
+False
+False
+True
+True
+=== #5 ===
+True
+True
+False
+False

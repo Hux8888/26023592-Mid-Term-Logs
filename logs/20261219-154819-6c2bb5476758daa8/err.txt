@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-fms36val\main.py", line 7
+    for i in sentence):
+                     ^
+SyntaxError: unmatched ')'
+=== #2 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-ysdqkda7\main.py", line 7
+    for i in sentence):
+                     ^
+SyntaxError: unmatched ')'
+=== #3 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-iswyn1vf\main.py", line 7
+    for i in sentence):
+                     ^
+SyntaxError: unmatched ')'
+=== #4 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-ocv8_5p3\main.py", line 7
+    for i in sentence):
+                     ^
+SyntaxError: unmatched ')'
+=== #5 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-hrxvg9oq\main.py", line 7
+    for i in sentence):
+                     ^
+SyntaxError: unmatched ')'
