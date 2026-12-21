@@ -1,0 +1,33 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-otq7jv98\main.py", line 17, in <module>
+    nokep=b/(2*a)
+          ~^^~~~~
+ZeroDivisionError: division by zero
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-ihs8hset\main.py", line 20, in <module>
+    no1=(b-math.sqrt(delta))/(2*a)
+        ~~~~~~~~~~~~~~~~~~~~^^~~~~
+ZeroDivisionError: division by zero
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-otn1w1xh\main.py", line 20, in <module>
+    no1=(b-math.sqrt(delta))/(2*a)
+        ~~~~~~~~~~~~~~~~~~~~^^~~~~
+ZeroDivisionError: division by zero
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-pyv5cz8t\main.py", line 3, in <module>
+    a = int(input())
+ValueError: invalid literal for int() with base 10: '2.5'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-63u9t03p\main.py", line 3, in <module>
+    a = int(input())
+ValueError: invalid literal for int() with base 10: '1.5'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-gzfdhmis\main.py", line 3, in <module>
+    a = int(input())
+ValueError: invalid literal for int() with base 10: '0.5'

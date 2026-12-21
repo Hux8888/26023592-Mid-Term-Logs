@@ -1,9 +1,0 @@
-=== #3 ===
-Traceback (most recent call last):
-  File "C:\Users\admin\AppData\Local\Temp\py-run-lnrlq1vu\main.py", line 11, in <module>
-    print(process_scores(data))
-          ~~~~~~~~~~~~~~^^^^^^
-  File "C:\Users\admin\AppData\Local\Temp\py-run-lnrlq1vu\main.py", line 7, in process_scores
-    TB=TB/len(data)
-       ~~^~~~~~~~~~
-ZeroDivisionError: division by zero

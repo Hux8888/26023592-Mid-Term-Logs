@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-i57rtw49\main.py", line 8, in <module>
+    nokep=b/(2*a)
+          ~^^~~~~
+ZeroDivisionError: division by zero
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-arqpxmcy\main.py", line 8, in <module>
+    nokep=b/(2*a)
+          ~^^~~~~
+ZeroDivisionError: division by zero
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-shha7f70\main.py", line 8, in <module>
+    nokep=b/(2*a)
+          ~^^~~~~
+ZeroDivisionError: division by zero
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-9_tpbkck\main.py", line 9, in <module>
+    no1=(b-math.sqrt(delta))/(2*a)
+           ~~~~~~~~~^^^^^^^
+ValueError: expected a nonnegative input, got -16.0
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-doqduzd0\main.py", line 8, in <module>
+    nokep=b/(2*a)
+          ~^^~~~~
+ZeroDivisionError: division by zero
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-6pmzeqs6\main.py", line 3, in <module>
+    a = int(input())
+ValueError: invalid literal for int() with base 10: '2.5'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-820e44iy\main.py", line 3, in <module>
+    a = int(input())
+ValueError: invalid literal for int() with base 10: '1.5'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-ott7my1z\main.py", line 3, in <module>
+    a = int(input())
+ValueError: invalid literal for int() with base 10: '0.5'

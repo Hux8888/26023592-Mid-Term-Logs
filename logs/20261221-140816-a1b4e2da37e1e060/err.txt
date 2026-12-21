@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-qo4tl8t_\main.py", line 6, in <module>
+    delta=b**2-(4*a*c)
+          ~^^~
+TypeError: unsupported operand type(s) for ** or pow(): 'str' and 'int'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-ow2cf1g_\main.py", line 6, in <module>
+    delta=b**2-(4*a*c)
+          ~^^~
+TypeError: unsupported operand type(s) for ** or pow(): 'str' and 'int'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-tsto6xsd\main.py", line 6, in <module>
+    delta=b**2-(4*a*c)
+          ~^^~
+TypeError: unsupported operand type(s) for ** or pow(): 'str' and 'int'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-buayokz9\main.py", line 6, in <module>
+    delta=b**2-(4*a*c)
+          ~^^~
+TypeError: unsupported operand type(s) for ** or pow(): 'str' and 'int'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-xz7es5vr\main.py", line 6, in <module>
+    delta=b**2-(4*a*c)
+          ~^^~
+TypeError: unsupported operand type(s) for ** or pow(): 'str' and 'int'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-pxqh3smt\main.py", line 6, in <module>
+    delta=b**2-(4*a*c)
+          ~^^~
+TypeError: unsupported operand type(s) for ** or pow(): 'str' and 'int'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-2uqn8p_2\main.py", line 6, in <module>
+    delta=b**2-(4*a*c)
+          ~^^~
+TypeError: unsupported operand type(s) for ** or pow(): 'str' and 'int'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-f5wc6iuf\main.py", line 6, in <module>
+    delta=b**2-(4*a*c)
+          ~^^~
+TypeError: unsupported operand type(s) for ** or pow(): 'str' and 'int'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-z_plir5b\main.py", line 6, in <module>
+    delta=b**2-(4*a*c)
+          ~^^~
+TypeError: unsupported operand type(s) for ** or pow(): 'str' and 'int'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-pfazarpa\main.py", line 6, in <module>
+    delta=b**2-(4*a*c)
+          ~^^~
+TypeError: unsupported operand type(s) for ** or pow(): 'str' and 'int'

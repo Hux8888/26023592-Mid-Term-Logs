@@ -1,0 +1,50 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-28qqxdc2\main.py", line 1, in <module>
+    n=int(input())
+ValueError: invalid literal for int() with base 10: '2 1'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-y10b6oas\main.py", line 1, in <module>
+    n=int(input())
+ValueError: invalid literal for int() with base 10: '-1 1'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-mk7mrbaa\main.py", line 1, in <module>
+    n=int(input())
+ValueError: invalid literal for int() with base 10: '0 1'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-3e43ddop\main.py", line 1, in <module>
+    n=int(input())
+ValueError: invalid literal for int() with base 10: '7 3'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-_xh9k6oq\main.py", line 1, in <module>
+    n=int(input())
+ValueError: invalid literal for int() with base 10: '0 999999999999999999'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-a4hey47b\main.py", line 1, in <module>
+    n=int(input())
+ValueError: invalid literal for int() with base 10: '1000000000000000000 1000000000000000000'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-rwqo9p7q\main.py", line 1, in <module>
+    n=int(input())
+ValueError: invalid literal for int() with base 10: '1000000000000000001 1000000000000000000'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-73sktvmh\main.py", line 1, in <module>
+    n=int(input())
+ValueError: invalid literal for int() with base 10: '2000000000000000000 1000000000000000000'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-lb_649tw\main.py", line 1, in <module>
+    n=int(input())
+ValueError: invalid literal for int() with base 10: '-4 3'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-12nnxlxg\main.py", line 1, in <module>
+    n=int(input())
+ValueError: invalid literal for int() with base 10: '2112202600000000 15112003'

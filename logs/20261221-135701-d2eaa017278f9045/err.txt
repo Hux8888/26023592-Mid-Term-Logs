@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-3rty_xke\main.py", line 2, in <module>
+    print(math.sqrt(2,2))
+          ~~~~~~~~~^^^^^
+TypeError: math.sqrt() takes exactly one argument (2 given)
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-5clj098e\main.py", line 2, in <module>
+    print(math.sqrt(2,2))
+          ~~~~~~~~~^^^^^
+TypeError: math.sqrt() takes exactly one argument (2 given)
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-ype58k4x\main.py", line 2, in <module>
+    print(math.sqrt(2,2))
+          ~~~~~~~~~^^^^^
+TypeError: math.sqrt() takes exactly one argument (2 given)
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-xzytons0\main.py", line 2, in <module>
+    print(math.sqrt(2,2))
+          ~~~~~~~~~^^^^^
+TypeError: math.sqrt() takes exactly one argument (2 given)
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-thfl49yr\main.py", line 2, in <module>
+    print(math.sqrt(2,2))
+          ~~~~~~~~~^^^^^
+TypeError: math.sqrt() takes exactly one argument (2 given)
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-rfyz3t50\main.py", line 2, in <module>
+    print(math.sqrt(2,2))
+          ~~~~~~~~~^^^^^
+TypeError: math.sqrt() takes exactly one argument (2 given)
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-h1o9f_wk\main.py", line 2, in <module>
+    print(math.sqrt(2,2))
+          ~~~~~~~~~^^^^^
+TypeError: math.sqrt() takes exactly one argument (2 given)
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-va_hxgth\main.py", line 2, in <module>
+    print(math.sqrt(2,2))
+          ~~~~~~~~~^^^^^
+TypeError: math.sqrt() takes exactly one argument (2 given)
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-_9g5m55b\main.py", line 2, in <module>
+    print(math.sqrt(2,2))
+          ~~~~~~~~~^^^^^
+TypeError: math.sqrt() takes exactly one argument (2 given)
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-o1y_apey\main.py", line 2, in <module>
+    print(math.sqrt(2,2))
+          ~~~~~~~~~^^^^^
+TypeError: math.sqrt() takes exactly one argument (2 given)

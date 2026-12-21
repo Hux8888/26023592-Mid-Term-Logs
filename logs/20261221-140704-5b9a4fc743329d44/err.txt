@@ -1,0 +1,21 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-y8rgu5mk\main.py", line 17, in <module>
+    print(f"Nghiem x = {(-c/b):.2f}")
+                         ~~^~
+ZeroDivisionError: division by zero
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-zdhs2x38\main.py", line 3, in <module>
+    a = int(input())
+ValueError: invalid literal for int() with base 10: '2.5'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-w8yksj15\main.py", line 3, in <module>
+    a = int(input())
+ValueError: invalid literal for int() with base 10: '1.5'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-0v33m012\main.py", line 3, in <module>
+    a = int(input())
+ValueError: invalid literal for int() with base 10: '0.5'

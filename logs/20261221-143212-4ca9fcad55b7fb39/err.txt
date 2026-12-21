@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-jdafcam0\main.py", line 4
+    def checkstep(n, k)
+                       ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-fc0x_v9u\main.py", line 4
+    def checkstep(n, k)
+                       ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-07aryt_7\main.py", line 4
+    def checkstep(n, k)
+                       ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-ljz5bepg\main.py", line 4
+    def checkstep(n, k)
+                       ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-r6s7kqhn\main.py", line 4
+    def checkstep(n, k)
+                       ^
+SyntaxError: expected ':'
+=== #6 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-ieu7k0hl\main.py", line 4
+    def checkstep(n, k)
+                       ^
+SyntaxError: expected ':'
+=== #7 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-u8fb0y6c\main.py", line 4
+    def checkstep(n, k)
+                       ^
+SyntaxError: expected ':'
+=== #8 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-_tr26clt\main.py", line 4
+    def checkstep(n, k)
+                       ^
+SyntaxError: expected ':'
+=== #9 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-ngeo7b53\main.py", line 4
+    def checkstep(n, k)
+                       ^
+SyntaxError: expected ':'
+=== #10 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-gd7dgzf5\main.py", line 4
+    def checkstep(n, k)
+                       ^
+SyntaxError: expected ':'

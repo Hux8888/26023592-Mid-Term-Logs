@@ -1,0 +1,80 @@
+=== #1 ===
+Vo so nghiem
+=== #2 ===
+Vo nghiem
+=== #3 ===
+Nghiem x = 2.00
+=== #4 ===
+Vo nghiem
+=== #5 ===
+Nghiem x = 2.33
+=== #6 ===
+Nghiem x1 = 1.00, x2 = 2.00
+=== #7 ===
+Nghiem x1 = -2.28, x2 = -0.22
+=== #8 ===
+Nghiem x1 = -1.77, x2 = -0.23
+=== #9 ===
+Nghiem x1 = 0.65, x2 = 2.15
+=== #10 ===
+Nghiem x = -2.00
+=== #11 ===
+Vo so nghiem
+=== #12 ===
+Vo nghiem
+=== #13 ===
+Nghiem x = 2.00
+=== #14 ===
+Vo nghiem
+=== #15 ===
+Nghiem x = 2.33
+=== #16 ===
+Nghiem x1 = 1.00, x2 = 2.00
+=== #17 ===
+Nghiem x1 = -2.28, x2 = -0.22
+=== #18 ===
+Nghiem x1 = -1.77, x2 = -0.23
+=== #19 ===
+Nghiem x1 = 0.65, x2 = 2.15
+=== #20 ===
+Nghiem x = -2.00
+=== #21 ===
+Vo so nghiem
+=== #22 ===
+Vo nghiem
+=== #23 ===
+Nghiem x = 2.00
+=== #24 ===
+Vo nghiem
+=== #25 ===
+Nghiem x = 2.33
+=== #26 ===
+Nghiem x1 = 1.00, x2 = 2.00
+=== #27 ===
+Nghiem x1 = -2.28, x2 = -0.22
+=== #28 ===
+Nghiem x1 = -1.77, x2 = -0.23
+=== #29 ===
+Nghiem x1 = 0.65, x2 = 2.15
+=== #30 ===
+Nghiem x = -2.00
+=== #31 ===
+Vo so nghiem
+=== #32 ===
+Vo nghiem
+=== #33 ===
+Nghiem x = 2.00
+=== #34 ===
+Vo nghiem
+=== #35 ===
+Nghiem x = 2.33
+=== #36 ===
+Nghiem x1 = 1.00, x2 = 2.00
+=== #37 ===
+Nghiem x1 = -2.28, x2 = -0.22
+=== #38 ===
+Nghiem x1 = -1.77, x2 = -0.23
+=== #39 ===
+Nghiem x1 = 0.65, x2 = 2.15
+=== #40 ===
+Nghiem x = -2.00

@@ -1,3 +1,0 @@
-listthing=["2","5","242","85","87","67]
-print(listthing[0:-1])
-print(listhing[2:5])

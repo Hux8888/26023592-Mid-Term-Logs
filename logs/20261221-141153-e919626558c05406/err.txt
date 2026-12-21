@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-o9jyapr9\main.py", line 15
+    elif a==0 and b!==0 and c!==0:
+                     ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-k92dzy6e\main.py", line 15
+    elif a==0 and b!==0 and c!==0:
+                     ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-9_22d5v2\main.py", line 15
+    elif a==0 and b!==0 and c!==0:
+                     ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-w27nqh_4\main.py", line 15
+    elif a==0 and b!==0 and c!==0:
+                     ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-akmuv4zn\main.py", line 15
+    elif a==0 and b!==0 and c!==0:
+                     ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-t72n21k6\main.py", line 15
+    elif a==0 and b!==0 and c!==0:
+                     ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-vjztmbnj\main.py", line 15
+    elif a==0 and b!==0 and c!==0:
+                     ^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-sml1mlz6\main.py", line 15
+    elif a==0 and b!==0 and c!==0:
+                     ^
+SyntaxError: invalid syntax
+=== #9 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-qo4uq7ry\main.py", line 15
+    elif a==0 and b!==0 and c!==0:
+                     ^
+SyntaxError: invalid syntax
+=== #10 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-6djgqanc\main.py", line 15
+    elif a==0 and b!==0 and c!==0:
+                     ^
+SyntaxError: invalid syntax

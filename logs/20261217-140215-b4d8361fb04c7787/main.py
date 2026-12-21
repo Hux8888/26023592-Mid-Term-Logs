@@ -1,1 +1,0 @@
-nums=list(input().split())

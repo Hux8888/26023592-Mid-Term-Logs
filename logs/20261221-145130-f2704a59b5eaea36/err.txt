@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-goj0l89k\main.py", line 16
+    for i in range(0,len(nums)):
+                                ^
+IndentationError: unindent does not match any outer indentation level
+=== #2 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-4nz1drhd\main.py", line 16
+    for i in range(0,len(nums)):
+                                ^
+IndentationError: unindent does not match any outer indentation level
+=== #3 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-1z3otr96\main.py", line 16
+    for i in range(0,len(nums)):
+                                ^
+IndentationError: unindent does not match any outer indentation level
+=== #4 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-jyq6b7kw\main.py", line 16
+    for i in range(0,len(nums)):
+                                ^
+IndentationError: unindent does not match any outer indentation level
+=== #5 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-f2qtgrwb\main.py", line 16
+    for i in range(0,len(nums)):
+                                ^
+IndentationError: unindent does not match any outer indentation level
+=== #6 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-_5ifn8f7\main.py", line 16
+    for i in range(0,len(nums)):
+                                ^
+IndentationError: unindent does not match any outer indentation level
+=== #7 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-_z_utg4q\main.py", line 16
+    for i in range(0,len(nums)):
+                                ^
+IndentationError: unindent does not match any outer indentation level
+=== #8 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-6mhui5is\main.py", line 16
+    for i in range(0,len(nums)):
+                                ^
+IndentationError: unindent does not match any outer indentation level
+=== #9 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-35mr2nyd\main.py", line 16
+    for i in range(0,len(nums)):
+                                ^
+IndentationError: unindent does not match any outer indentation level
+=== #10 ===
+  File "C:\Users\admin\AppData\Local\Temp\py-run-ojvb3myq\main.py", line 16
+    for i in range(0,len(nums)):
+                                ^
+IndentationError: unindent does not match any outer indentation level

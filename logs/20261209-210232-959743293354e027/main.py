@@ -1,5 +1,0 @@
-M = int(input())
-N = int(input())
-s1 = input()
-s2 = input()
-print(s1*M+(s2*N))

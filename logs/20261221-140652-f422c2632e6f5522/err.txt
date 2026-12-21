@@ -1,0 +1,33 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-n7w0rdkb\main.py", line 17, in <module>
+    printprint(f"Nghiem x = {(-c/b):.2f}")
+    ^^^^^^^^^^
+NameError: name 'printprint' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-yyi7rv1m\main.py", line 17, in <module>
+    printprint(f"Nghiem x = {(-c/b):.2f}")
+    ^^^^^^^^^^
+NameError: name 'printprint' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-vi0xoagn\main.py", line 17, in <module>
+    printprint(f"Nghiem x = {(-c/b):.2f}")
+    ^^^^^^^^^^
+NameError: name 'printprint' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-2ulajodw\main.py", line 3, in <module>
+    a = int(input())
+ValueError: invalid literal for int() with base 10: '2.5'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-jgejpz1g\main.py", line 3, in <module>
+    a = int(input())
+ValueError: invalid literal for int() with base 10: '1.5'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\admin\AppData\Local\Temp\py-run-sjkh7uwl\main.py", line 3, in <module>
+    a = int(input())
+ValueError: invalid literal for int() with base 10: '0.5'
